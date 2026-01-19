@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data / training outputs (do not commit)
+markets_by_event.npz
+checkpoints/
+lightning_logs/
+tb_logs/
+*.pt
+*.ckpt
+
+# Kalshi auth material (never commit)
+**/key
+**/*.pem
+**/.env
+.env
+
